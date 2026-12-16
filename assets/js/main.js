@@ -7,7 +7,8 @@
   const setMenu = (open) => {
     menu.classList.toggle('is-open', open);
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    const en = document.documentElement.lang === 'en';
+    toggle.setAttribute('aria-label', open ? (en ? 'Close menu' : '메뉴 닫기') : (en ? 'Open menu' : '메뉴 열기'));
   };
   toggle.addEventListener('click', () => setMenu(!menu.classList.contains('is-open')));
   menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
