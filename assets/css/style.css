@@ -121,7 +121,7 @@ ul, ol { list-style: none; }
 .timeline > div { display: grid; grid-template-columns: 10.5em 1fr; gap: 14px; }
 .timeline dt { color: var(--muted); font-weight: 600; font-variant-numeric: tabular-nums; }
 .timeline dd { font-weight: 700; }
-.skills { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 34px; }
+.skills { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin-bottom: 34px; }
 .skills li { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; font-weight: 600; font-size: .88rem; line-height: 1.3; }
 .skills img { width: 36px; height: 36px; object-fit: contain; }
 .langs li { font-weight: 700; font-size: 1.1rem; line-height: 1.5; }
@@ -289,8 +289,7 @@ main figure img { cursor: zoom-in; }
   .hero { grid-template-columns: minmax(0, 1fr); }
   .hero__photo { order: -1; justify-self: start; max-width: 170px; padding: 7px; }
   .timeline > div { grid-template-columns: 1fr; gap: 0; }
-  .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .skills li { flex-direction: row; align-items: center; }
+  .skills { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .hub__item { grid-template-columns: 1fr; gap: 2px; }
   .mosaic { grid-template-columns: minmax(0, 1fr); }
   .mosaic img, .mosaic__wide img { aspect-ratio: 16 / 10; }
