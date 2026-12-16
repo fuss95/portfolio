@@ -189,7 +189,7 @@ html[lang="en"] .hub__name { font-size: .88rem; overflow-wrap: normal; }
 .me p { font-weight: 600; line-height: 1.5; }
 .hub { margin: 0 0 clamp(24px, 3vw, 40px); }
 .hub__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 3vw, 40px); background: var(--panel-2); border-radius: var(--radius); padding: clamp(20px, 2.6vw, 30px) clamp(20px, 3vw, 36px); }
-.hub__item { --c: var(--green-soft); display: grid; align-content: start; gap: 8px; }
+.hub__item { --c: var(--green-soft); display: grid; align-content: start; gap: 8px; text-align: center; }
 .hub__item--red { --c: var(--red); }
 .hub__item--blue { --c: #b8e9ff; }
 .hub__item dt { color: var(--c); font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
@@ -227,7 +227,7 @@ html[lang="en"] .hub__name { font-size: .88rem; overflow-wrap: normal; }
 .points .authors .hl { color: var(--green-soft); }
 .link { color: var(--green-soft); font-weight: 600; font-size: .92rem; border-bottom: 1px solid currentColor; }
 .link:hover { color: var(--text); }
-.insight { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: .6em; border-top: 1px solid var(--line-strong); padding-top: 22px; color: var(--green); font-weight: 700; font-size: clamp(1rem, 1.6vw, 1.3rem); line-height: 1.5; text-wrap: balance; }
+.insight { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: .6em; border-top: 1px solid var(--line-strong); padding-top: 22px; color: var(--green); font-weight: 700; font-size: clamp(1rem, 1.45vw, 1.18rem); line-height: 1.5; text-wrap: pretty; }
 .insight strong { text-transform: uppercase; letter-spacing: .04em; white-space: nowrap; }
 .insight strong::after { content: " :"; }
 
@@ -265,6 +265,7 @@ main figure img { cursor: zoom-in; }
 @media (max-width: 960px) {
   .split, .split--media, .profile { grid-template-columns: minmax(0, 1fr); }
   .hub__list { grid-template-columns: minmax(0, 1fr); }
+  .hub__item { text-align: left; }
   .orgs { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; row-gap: 14px; }
   .org { grid-template-rows: none; grid-row: auto; grid-template-columns: 110px minmax(0, 1fr); column-gap: 20px; justify-items: start; text-align: left; align-items: start; }
   .org > * { grid-column: 2; }
