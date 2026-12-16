@@ -41,7 +41,7 @@
     const big = box.querySelector('img');
     const cap = box.querySelector('p');
     document.querySelectorAll('main figure img').forEach((img) => {
-      if (img.closest('.hero__photo')) return;
+      if (img.closest('.hero__photo') || img.closest('a')) return;
       img.tabIndex = 0;
       img.setAttribute('role', 'button');
       const open = () => {
