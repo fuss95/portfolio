@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="en" href="en/">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=202612170102">
+  <link rel="stylesheet" href="assets/css/style.css?v=202612170107">
 </head>
 <body>
   <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -189,62 +189,51 @@
       <div class="panel">
         <p class="lead">각 기관의 요구사항을 '게임'이라는 언어에 맞게 번역</p>
 
-        <div class="diagram">
-          <article class="node node--asan org--red">
-            <div class="node__text node__text--r">
-              <h4>의료적 요구사항</h4>
-              <p class="org__need">운동 및 임상 효과 확보</p>
-            </div>
-            <div class="node__org">
-              <p class="org__role">연구책임기관</p>
-              <div class="org__logo"><img loading="lazy" src="assets/img/logo-asan.png" alt="서울아산병원" width="700" height="197"></div>
-            </div>
-            <div class="node__text">
-              <h5>Clinical / Research</h5>
-              <ul>
-                <li>처방 횟수 및 강도 준수</li>
-                <li>부정확한 동작 방지</li>
-                <li>운동량 확보</li>
-              </ul>
-            </div>
+        <div class="orgs">
+          <article class="org org--red">
+            <div class="org__logo"><img loading="lazy" src="assets/img/logo-asan.png" alt="서울아산병원" width="700" height="197"></div>
+            <p class="org__role">연구책임기관</p>
+            <h4>의료적 요구사항</h4>
+            <p class="org__need">운동 및 임상 효과 확보</p>
+            <h5>Clinical / Research</h5>
+            <ul>
+              <li>처방 횟수 및 강도 준수</li>
+              <li>부정확한 동작 방지</li>
+              <li>운동량 확보</li>
+            </ul>
           </article>
-          <div class="diagram__v" aria-hidden="true"><svg class="arrow" viewBox="0 0 16 44" width="16" height="44"><path d="M8 9V35" stroke-width="3"/><path d="M8 0l-7 11h14zM8 44l-7-11h14z" stroke="none"/></svg></div>
-          <article class="node node--unist org--blue">
-            <div class="node__text">
-              <h5>Sensor Engineering</h5>
-              <ul>
-                <li>IMU 센서 로직 개발</li>
-                <li>센서 정확도, 판정 기준 구현</li>
-              </ul>
-            </div>
-            <div class="node__org">
-              <h4>기술적 요구사항</h4>
-              <p class="org__need">센서 로직 및 측정 정확도 구현</p>
-              <div class="org__logo"><img loading="lazy" src="assets/img/logo-unist.png" alt="UNIST" width="700" height="149"></div>
-              <p class="org__role">센서 개발</p>
-            </div>
+          <article class="org org--blue">
+            <div class="org__logo"><img loading="lazy" src="assets/img/logo-unist.png" alt="UNIST" width="700" height="149"></div>
+            <p class="org__role">센서 개발</p>
+            <h4>기술적 요구사항</h4>
+            <p class="org__need">센서 로직 및 측정 정확도 구현</p>
+            <h5>Sensor Engineering</h5>
+            <ul>
+              <li>IMU 센서 로직 개발</li>
+              <li>센서 정확도, 판정 기준 구현</li>
+            </ul>
           </article>
-          <div class="hub__me">
-            <div class="hub__core"><svg class="arrow arrow--l" viewBox="0 0 56 16" width="56" height="16" aria-hidden="true"><path d="M9 8H47" stroke-width="3"/><path d="M0 8l11-7v14zM56 8l-11-7v14z" stroke="none"/></svg><span class="hub__name">김병준</span><svg class="arrow arrow--r" viewBox="0 0 56 16" width="56" height="16" aria-hidden="true"><path d="M9 8H47" stroke-width="3"/><path d="M0 8l11-7v14zM56 8l-11-7v14z" stroke="none"/></svg></div>
+          <article class="org org--green">
+            <div class="org__logo org__logo--round"><img loading="lazy" src="assets/img/logo-skku.png" alt="성균관대학교" width="300" height="300"></div>
+            <p class="org__role">게임 제작</p>
+            <h4>게임적 요구사항</h4>
+            <p class="org__need">재미를 통한 지속적 플레이 유도</p>
+            <h5>Game / User Experience</h5>
+            <ul>
+              <li>재미와 참여도 유지</li>
+              <li>성취감 제공</li>
+              <li>지루하지 않은 게임 플레이</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="links" aria-hidden="true"><span><svg class="arrow" viewBox="0 0 16 44" width="16" height="44"><path d="M8 9V35" stroke-width="3"/><path d="M8 0l-7 11h14zM8 44l-7-11h14z" stroke="none"/></svg></span><span><svg class="arrow" viewBox="0 0 16 44" width="16" height="44"><path d="M8 9V35" stroke-width="3"/><path d="M8 0l-7 11h14zM8 44l-7-11h14z" stroke="none"/></svg></span><span><svg class="arrow" viewBox="0 0 16 44" width="16" height="44"><path d="M8 9V35" stroke-width="3"/><path d="M8 0l-7 11h14zM8 44l-7-11h14z" stroke="none"/></svg></span></div>
+        <div class="me">
+          <span class="hub__name">김병준</span>
+          <div class="me__text">
             <strong>Project Managing &amp; Game Design</strong>
             <p>각 기관의 요구사항 정리하여 게임 시스템 기획 · 프로젝트 관리(성균관대학교)</p>
           </div>
-          <article class="node node--skku org--green">
-            <div class="node__org">
-              <h4>게임적 요구사항</h4>
-              <p class="org__need">재미를 통한 지속적 플레이 유도</p>
-              <div class="org__logo org__logo--round"><img loading="lazy" src="assets/img/logo-skku.png" alt="성균관대학교" width="300" height="300"></div>
-              <p class="org__role">게임 제작</p>
-            </div>
-            <div class="node__text">
-              <h5>Game / User Experience</h5>
-              <ul>
-                <li>재미와 참여도 유지</li>
-                <li>성취감 제공</li>
-                <li>지루하지 않은 게임 플레이</li>
-              </ul>
-            </div>
-          </article>
         </div>
 
         <div class="hub">
@@ -417,6 +406,6 @@
     <p></p>
   </dialog>
 
-  <script src="assets/js/main.js?v=202612170102" defer></script>
+  <script src="assets/js/main.js?v=202612170107" defer></script>
 </body>
 </html>
