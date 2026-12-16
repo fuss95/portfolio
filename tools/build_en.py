@@ -51,7 +51,7 @@ T=[
 ('게임 제작','Game development'),('게임적 요구사항','Game requirements'),('재미를 통한 지속적 플레이 유도','Sustain play through fun'),
 ('재미와 참여도 유지','Keep it fun and engaging'),('성취감 제공','Give a sense of achievement'),('지루하지 않은 게임 플레이','Gameplay that never gets boring'),
 ('<span class="hub__name">김병준</span>','<span class="hub__name">ByungJoon Kim</span>'),
-('각 기관의 요구사항 정리하여 게임 시스템 기획 · 프로젝트 관리(성균관대학교)',"Organized each institution's requirements into game system design · Project management (Sungkyunkwan University)"),
+('각 기관의 요구사항 정리하여 게임 시스템 기획 · 프로젝트 관리(성균관대학교)',"Turned each institution's requirements into game system design · Project management (SKKU)"),
 ('서울아산병원 및 UNIST의 요구사항 정리','Organized the requirements of Asan Medical Center and UNIST'),
 ('영역별 요구사항을 성균관대 팀에게 전달<br>게임 기획상 제약사항은 아산병원에게 전달','Relayed each domain\'s requirements to the SKKU team<br>Relayed game design constraints to Asan Medical Center'),
 ('정기 회의 발표 담당 및 빌드 일정 관리<br>프로젝트 관리','Presented at regular meetings and managed build schedules<br>Project management'),
