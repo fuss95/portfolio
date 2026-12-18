@@ -3,13 +3,13 @@ h=open('index.html').read()
 T=[
 ('<html lang="ko">','<html lang="en">'),
 ('<title>김병준 · Portfolio</title>','<title>ByungJoon Kim · Portfolio</title>'),
-('''content="현장 관계자들의 다양한 '언어'를 번역하는 김병준의 포트폴리오. 글로벌 행사 커뮤니케이션, 게임 프로젝트 매니지먼트, 연구 경험."''','''content="Portfolio of ByungJoon Kim, who translates the many 'languages' spoken by people in the field. Global event communications, game project management, and research."'''),
-('content="김병준 · Portfolio"','content="ByungJoon Kim · Portfolio"'),
-('''content="현장 관계자들의 다양한 '언어'를 번역합니다."''','''content="Translating the many 'languages' spoken by people in the field."'''),
+('''content="현장 관계자들의 다양한 '언어'를 번역하는 김병준의 포트폴리오. 글로벌 행사 커뮤니케이션, 게임 프로젝트 매니지먼트, 연구 경험."''','''content="Games, and everyone it takes to make them. Game designer and project manager working across research, development, and international events."'''),
+('content="김병준 · Portfolio"','content="ByungJoon Kim · Game Designer &amp; Project Manager"'),
+('''content="현장 관계자들의 다양한 '언어'를 번역합니다."''','''content="Games, and everyone it takes to make them. Game designer and project manager working across research, development, and international events."'''),
 ('본문으로 건너뛰기','Skip to content'),
 ('<a class="nav__brand" href="#top">김병준</a>','<a class="nav__brand" href="#top">ByungJoon Kim</a>'),
 ('aria-label="메뉴 열기"','aria-label="Open menu"'),('aria-label="섹션"','aria-label="Sections"'),
-("<h1>현장 관계자들의 다양한<br><em>'언어'</em>를 번역하는<br>김병준입니다.</h1>","<h1>I'm ByungJoon Kim.<br>I translate the many<br><em>'languages'</em> of the field.</h1>"),
+("<h1>현장 관계자들의 다양한<br><em>'언어'</em>를 번역하는<br>김병준입니다.</h1>",'<h1><em>Games,</em> and everyone<br>it takes to make them.</h1>\n        <p class="hero__sub">ByungJoon Kim · Game designer and project manager working across research, development, and international events.</p>'),
 ('alt="김병준 프로필 사진"','alt="Portrait of ByungJoon Kim"'),
 ('성균관대학교 게임디자인학과(석사) 수료',"Master's coursework completed, Dept. of Game Design, Sungkyunkwan University"),
 ('성균관대학교 영상학과(학사) 졸업',"Bachelor's degree, Dept. of Film, Television &amp; Multimedia, Sungkyunkwan University"),
@@ -107,6 +107,9 @@ for k,v in T:
 e=e.replace('<a class="nav__lang" href="en/" lang="en" hreflang="en">EN</a>','<a class="nav__lang" href="../" lang="ko" hreflang="ko">KO</a>')
 e=e.replace('<link rel="alternate" hreflang="en" href="en/">','<link rel="alternate" hreflang="ko" href="../">')
 e=e.replace('"assets/','"../assets/')
+OG='https://fuss95.github.io/portfolio/'
+e=e.replace('  <meta property="og:type" content="website">','  <meta property="og:type" content="website">\n  <meta property="og:url" content="'+OG+'en/">\n  <meta property="og:image" content="'+OG+'assets/img/og-en.png">\n  <meta property="og:image:width" content="1200">\n  <meta property="og:image:height" content="630">\n  <meta name="twitter:card" content="summary_large_image">')
+assert 'og:image' in e
 left=[l for l in e.split('\n') if re.search('[가-힣]',l)]
 print(len(left)); [print(l.strip()[:200]) for l in left]
 import os; os.makedirs('en',exist_ok=True); open('en/index.html','w').write(e)
